@@ -22,6 +22,10 @@ class BasePage:
     def wait_for_element(self, locator, timeout=TIMEOUT):
         return WebDriverWait(self.driver, timeout).until(EC.visibility_of_element_located(locator))
     
+    @allure.step("Ожидание url")
+    def wait_for_url_contains(self, url, timeout=TIMEOUT):
+        return WebDriverWait(self.driver, timeout).until(EC.url_contains(url))
+    
     @allure.step("Проверить отображение элемента {locator}")
     def is_element_displayed(self, locator):
         try:

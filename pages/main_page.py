@@ -1,6 +1,6 @@
 import allure
 from locators.main_locators import Main_Locators
-from url import MAIN_URL
+from url import MAIN_URL, DZEN_URL
 from pages.base_page import BasePage
 
 
@@ -19,6 +19,18 @@ class MainPage(BasePage):
     @allure.step('Кликнуть по кнопке "Заказать" в хэдере')
     def click_on_order_button_in_header(self):
         self.click_element(Main_Locators.ORDER_BUTTON_HEADER)
+
+    @allure.step('Прокрутить до кнопки "Заказать" внизу страницы')
+    def scroll_to_order_button_bottom(self):
+        self.scroll_to_element(Main_Locators.ORDER_BUTTON_BOTTOM)
+
+    @allure.step('Подождать прогрузки кнопки "Заказать" внизу страницы')
+    def wait_visibility_of_order_button_bottom(self):
+        self.wait_for_element(Main_Locators.ORDER_BUTTON_BOTTOM)    
+
+    @allure.step('Кликнуть по кнопке "Заказать" внизу страницы')
+    def click_on_order_button_bottom(self):
+        self.click_element(Main_Locators.ORDER_BUTTON_BOTTOM)
 
     @allure.step('Подождать прогрузки лого "Яндекс"в хэдере')
     def wait_visability_of_header_logo_yandex(self):
@@ -63,5 +75,9 @@ class MainPage(BasePage):
     @allure.step('Проверить отображение главного заголовка на главной странице')
     def is_main_header_displayed(self):
         return self.is_element_displayed(Main_Locators.HOME_HEADER)
+    
+    @allure.step("Ожидание перехода на страницу dzen.ru")
+    def wait_for_url_contains_dzen(self):
+        self.wait_for_url_contains(DZEN_URL)
     
     

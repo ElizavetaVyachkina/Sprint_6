@@ -13,15 +13,6 @@ class OrderPage(BasePage):
     def open(self):
         self.driver.get(self.URL)
 
-    @allure.step('Прокрутить до кнопки "Заказать" внизу страницы')
-    def scroll_to_order_button_bottom(self):
-        self.scroll_to_element(Main_Locators.ORDER_BUTTON_BOTTOM)
-
-    @allure.step('Нажать на кнопку "Заказать" в хедере')
-    def click_order_button_header(self):
-        self.click_element(Main_Locators.ORDER_BUTTON_HEADER)
-
-
     @allure.step('Заполнение первой части формы (Для кого самокат)')
     def fill_first_form(self, test_data):
         self.wait_for_element(Order_Locators.NAME_FIELD)

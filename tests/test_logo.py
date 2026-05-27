@@ -24,5 +24,4 @@ class TestLogoRedirect:
         main_page.wait_visability_of_header_logo_yandex()
         main_page.click_on_logo_yandex()
         main_page.switch_to_next_tab()
-        time.sleep(2)
-        assert DZEN_URL in main_page.url, f"Ожидался переход на {DZEN_URL}, получен URL: {main_page.url}"
+        assert main_page.wait_for_url_contains_dzen, f"Ожидался переход на {DZEN_URL}, получен URL: {main_page.url}"

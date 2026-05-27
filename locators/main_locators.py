@@ -32,26 +32,4 @@ class Main_Locators:
         8: (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-7")]')
     }
 
-    #QUESTION_1 = (By.XPATH, '//div[contains(@id,"accordion__heading-8")]')
-    #ANSWER_1 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-8")]')
-    
-    #QUESTION_2 = (By.XPATH, '//div[contains(@id,"accordion__heading-9")]')
-    #ANSWER_2 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-9")]')
-    
-    #QUESTION_3 = (By.XPATH, '//div[contains(@id,"accordion__heading-10")]')
-    #ANSWER_3 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-10")]')
-    
-    #QUESTION_4 = (By.XPATH, '//div[contains(@id,"accordion__heading-11")]')
-    #ANSWER_4 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-11")]')
-    
-    #QUESTION_5 = (By.XPATH, '//div[contains(@id,"accordion__heading-12")]')
-    #ANSWER_5 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-12")]')
-    
-   # QUESTION_6 = (By.XPATH, '//div[contains(@id,"accordion__heading-13")]')
-  #  ANSWER_6 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-13")]')
-    
-   # QUESTION_7 = (By.XPATH, '//div[contains(@id,"accordion__heading-14")]')
-   # ANSWER_7 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-14")]')
-#
-  #  QUESTION_8 = (By.XPATH, '//div[contains(@id,"accordion__heading-15")]')
-  #  ANSWER_8 = (By.XPATH, '//div[contains(@aria-labelledby,"accordion__heading-15")]')
+   
